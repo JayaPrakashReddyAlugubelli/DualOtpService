@@ -1,0 +1,186 @@
+2025-08-07 10:46:45 [main] INFO  com.example.dualotpservice.DualOtpServiceApplication - Starting DualOtpServiceApplication using Java 17.0.12 with PID 36984 (C:\Users\jayap_atxgchn\Downloads\DualOtpService\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\DualOtpService)
+2025-08-07 10:46:45 [main] DEBUG com.example.dualotpservice.DualOtpServiceApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-07 10:46:45 [main] INFO  com.example.dualotpservice.DualOtpServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-07 10:46:46 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-07 10:46:46 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-07 10:46:46 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-07 10:46:46 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-07 10:46:46 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-07 10:46:46 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 835 ms
+2025-08-07 10:46:46 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-07 10:46:46 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-07 10:46:46 [main] INFO  com.example.dualotpservice.DualOtpServiceApplication - Started DualOtpServiceApplication in 1.403 seconds (process running for 1.937)
+2025-08-07 10:47:03 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-07 10:47:03 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-07 10:47:03 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-07 10:47:03 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.controller.OtpController - Received OTP request for email: invalid-email and mobile: +919876543210
+2025-08-07 10:47:03 [http-nio-8080-exec-1] WARN  com.example.dualotpservice.controller.OtpController - Email validation failed: invalid email format - invalid-email
+2025-08-07 10:47:21 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.controller.OtpController - Received OTP request for email: invalid-email and mobile: +919876543210
+2025-08-07 10:47:21 [http-nio-8080-exec-2] WARN  com.example.dualotpservice.controller.OtpController - Email validation failed: invalid email format - invalid-email
+2025-08-07 10:47:31 [http-nio-8080-exec-3] INFO  com.example.dualotpservice.controller.OtpController - Received OTP request for email: jayaprakashreddy.ittechie@gmail.com and mobile: 9876543210
+2025-08-07 10:47:31 [http-nio-8080-exec-3] WARN  com.example.dualotpservice.controller.OtpController - Mobile validation failed: invalid mobile format - 9876543210. Expected format: +91XXXXXXXXXX (10 digits after +91)
+2025-08-07 10:49:41 [main] INFO  com.example.dualotpservice.DualOtpServiceApplication - Starting DualOtpServiceApplication using Java 17.0.12 with PID 28324 (C:\Users\jayap_atxgchn\Downloads\DualOtpService\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\DualOtpService)
+2025-08-07 10:49:41 [main] DEBUG com.example.dualotpservice.DualOtpServiceApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-07 10:49:41 [main] INFO  com.example.dualotpservice.DualOtpServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-07 10:49:42 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-07 10:49:42 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-07 10:49:42 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-07 10:49:42 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-07 10:49:42 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-07 10:49:42 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 740 ms
+2025-08-07 10:49:42 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-07 10:49:42 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-07 10:49:42 [main] INFO  com.example.dualotpservice.DualOtpServiceApplication - Started DualOtpServiceApplication in 1.324 seconds (process running for 1.877)
+2025-08-07 10:49:53 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-07 10:49:53 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-07 10:49:53 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-08-07 10:49:53 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.controller.OtpController - Received OTP request for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919900516413
+2025-08-07 10:49:53 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.controller.OtpController - Validation passed for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919900516413
+2025-08-07 10:49:53 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.service.OtpService - Starting OTP generation and sending process for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919900516413
+2025-08-07 10:49:53 [http-nio-8080-exec-1] DEBUG com.example.dualotpservice.service.OtpService - Generated OTP: 261861
+2025-08-07 10:49:53 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.service.OtpService - Generated OTP: 261861 for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919900516413
+2025-08-07 10:49:59 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.service.OtpService - Email sent successfully to: jayaprakashreddy.ittechie@gmail.com
+2025-08-07 10:49:59 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.service.OtpService - Email sent successfully to: jayaprakashreddy.ittechie@gmail.com
+2025-08-07 10:50:02 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.service.OtpService - SMS sent successfully. SID: SM21ea10c126239b5bd51e77135793b76f to mobile: +919900516413
+2025-08-07 10:50:02 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.service.OtpService - SMS sent successfully to: +919900516413
+2025-08-07 10:50:02 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.service.OtpService - OTP sent successfully to both email and mobile. Response: OTP successfully sent to your mail id: jayaprakashreddy.ittechie@gmail.com, mobile: +919900516413, OTP: 261861
+2025-08-07 10:50:02 [http-nio-8080-exec-1] INFO  com.example.dualotpservice.controller.OtpController - OTP request processed successfully. Response: OTP successfully sent to your mail id: jayaprakashreddy.ittechie@gmail.com, mobile: +919900516413, OTP: 261861
+2025-08-07 10:50:19 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.controller.OtpController - Received OTP request for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919900516413
+2025-08-07 10:50:19 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.controller.OtpController - Validation passed for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919900516413
+2025-08-07 10:50:19 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.service.OtpService - Starting OTP generation and sending process for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919900516413
+2025-08-07 10:50:19 [http-nio-8080-exec-2] DEBUG com.example.dualotpservice.service.OtpService - Generated OTP: 702254
+2025-08-07 10:50:19 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.service.OtpService - Generated OTP: 702254 for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919900516413
+2025-08-07 10:50:25 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.service.OtpService - Email sent successfully to: jayaprakashreddy.ittechie@gmail.com
+2025-08-07 10:50:25 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.service.OtpService - Email sent successfully to: jayaprakashreddy.ittechie@gmail.com
+2025-08-07 10:50:25 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.service.OtpService - SMS sent successfully. SID: SM77a53df9444a2ea68230bf6d0a5f2c24 to mobile: +919900516413
+2025-08-07 10:50:25 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.service.OtpService - SMS sent successfully to: +919900516413
+2025-08-07 10:50:25 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.service.OtpService - OTP sent successfully to both email and mobile. Response: OTP successfully sent to your mail id: jayaprakashreddy.ittechie@gmail.com, mobile: +919900516413, OTP: 702254
+2025-08-07 10:50:25 [http-nio-8080-exec-2] INFO  com.example.dualotpservice.controller.OtpController - OTP request processed successfully. Response: OTP successfully sent to your mail id: jayaprakashreddy.ittechie@gmail.com, mobile: +919900516413, OTP: 702254
+2025-08-07 10:50:32 [http-nio-8080-exec-3] INFO  com.example.dualotpservice.controller.OtpController - Received OTP request for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919603049994
+2025-08-07 10:50:32 [http-nio-8080-exec-3] INFO  com.example.dualotpservice.controller.OtpController - Validation passed for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919603049994
+2025-08-07 10:50:32 [http-nio-8080-exec-3] INFO  com.example.dualotpservice.service.OtpService - Starting OTP generation and sending process for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919603049994
+2025-08-07 10:50:32 [http-nio-8080-exec-3] DEBUG com.example.dualotpservice.service.OtpService - Generated OTP: 245735
+2025-08-07 10:50:32 [http-nio-8080-exec-3] INFO  com.example.dualotpservice.service.OtpService - Generated OTP: 245735 for email: jayaprakashreddy.ittechie@gmail.com and mobile: +919603049994
+2025-08-07 10:50:38 [http-nio-8080-exec-3] INFO  com.example.dualotpservice.service.OtpService - Email sent successfully to: jayaprakashreddy.ittechie@gmail.com
+2025-08-07 10:50:38 [http-nio-8080-exec-3] INFO  com.example.dualotpservice.service.OtpService - Email sent successfully to: jayaprakashreddy.ittechie@gmail.com
+2025-08-07 10:50:40 [http-nio-8080-exec-3] ERROR com.example.dualotpservice.service.OtpService - Error sending SMS to +919603049994: The number +91960304XXXX is unverified. Trial accounts cannot send messages to unverified numbers; verify +91960304XXXX at twilio.com/user/account/phone-numbers/verified, or purchase a Twilio number to send messages to unverified numbers
+com.twilio.exception.ApiException: The number +91960304XXXX is unverified. Trial accounts cannot send messages to unverified numbers; verify +91960304XXXX at twilio.com/user/account/phone-numbers/verified, or purchase a Twilio number to send messages to unverified numbers
+	at com.twilio.rest.api.v2010.account.MessageCreator.create(MessageCreator.java:338) ~[twilio-9.14.1.jar:?]
+	at com.twilio.rest.api.v2010.account.MessageCreator.create(MessageCreator.java:36) ~[twilio-9.14.1.jar:?]
+	at com.twilio.base.Creator.create(Creator.java:40) ~[twilio-9.14.1.jar:?]
+	at com.example.dualotpservice.service.OtpService.sendSms(OtpService.java:103) [classes/:?]
+	at com.example.dualotpservice.service.OtpService.generateAndSendOtpEmailSms(OtpService.java:47) [classes/:?]
+	at com.example.dualotpservice.controller.OtpController.sendOtpEmailSms(OtpController.java:73) [classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) [spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) [tomcat-embed-core-10.1.16.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) [spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) [tomcat-embed-core-10.1.16.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) [tomcat-embed-websocket-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
+2025-08-07 10:50:40 [http-nio-8080-exec-3] ERROR com.example.dualotpservice.service.OtpService - Error sending SMS to +919603049994: Failed to send SMS
+java.lang.RuntimeException: Failed to send SMS
+	at com.example.dualotpservice.service.OtpService.sendSms(OtpService.java:108) ~[classes/:?]
+	at com.example.dualotpservice.service.OtpService.generateAndSendOtpEmailSms(OtpService.java:47) [classes/:?]
+	at com.example.dualotpservice.controller.OtpController.sendOtpEmailSms(OtpController.java:73) [classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) [spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) [spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) [tomcat-embed-core-10.1.16.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) [spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) [tomcat-embed-core-10.1.16.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) [tomcat-embed-websocket-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
+Caused by: com.twilio.exception.ApiException: The number +91960304XXXX is unverified. Trial accounts cannot send messages to unverified numbers; verify +91960304XXXX at twilio.com/user/account/phone-numbers/verified, or purchase a Twilio number to send messages to unverified numbers
+	at com.twilio.rest.api.v2010.account.MessageCreator.create(MessageCreator.java:338) ~[twilio-9.14.1.jar:?]
+	at com.twilio.rest.api.v2010.account.MessageCreator.create(MessageCreator.java:36) ~[twilio-9.14.1.jar:?]
+	at com.twilio.base.Creator.create(Creator.java:40) ~[twilio-9.14.1.jar:?]
+	at com.example.dualotpservice.service.OtpService.sendSms(OtpService.java:103) ~[classes/:?]
+	... 52 more
+2025-08-07 10:50:40 [http-nio-8080-exec-3] WARN  com.example.dualotpservice.service.OtpService - OTP sent to email only. SMS failed. Response: OTP successfully sent to your mail id: jayaprakashreddy.ittechie@gmail.com, mobile: +919603049994, OTP: 245735 (SMS failed)
+2025-08-07 10:50:40 [http-nio-8080-exec-3] INFO  com.example.dualotpservice.controller.OtpController - OTP request processed successfully. Response: OTP successfully sent to your mail id: jayaprakashreddy.ittechie@gmail.com, mobile: +919603049994, OTP: 245735 (SMS failed)

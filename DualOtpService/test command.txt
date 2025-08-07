@@ -1,0 +1,2 @@
+run below command Powershell:
+Invoke-WebRequest -Uri "http://localhost:8080/api/otp/send-email-sms" -Method POST -Headers @{"Content-Type"="application/json"} -Body '{"email": "test@gmail.com", "mobile": "+91987654321"}'

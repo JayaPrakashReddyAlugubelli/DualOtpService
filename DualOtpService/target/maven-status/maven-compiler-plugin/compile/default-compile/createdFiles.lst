@@ -1,0 +1,5 @@
+com\example\dualotpservice\DualOtpServiceApplication.class
+com\example\dualotpservice\dto\OtpRequest.class
+com\example\dualotpservice\service\OtpService.class
+com\example\dualotpservice\config\TwilioConfig.class
+com\example\dualotpservice\controller\OtpController.class
